@@ -1,6 +1,6 @@
 const projects = [
     {
-        title: "SmartShopper – Recipe-Based Shopping App",
+        title: "Velbis – Droppshipping Management Plateform",
         image: "https://picsum.photos/600/400?random=21",
         description:
             "A mobile web app that creates shopping lists from recipes using Cordova, SQLite and Bootstrap.",
